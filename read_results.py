@@ -1,7 +1,7 @@
 import pandas
 import os
 
-source_dir = "/home/stardust/Documents/finn_v4"
+source_dir = "/home/stardust/Documents/finn_v3"
 dir_list = os.listdir(source_dir)
 # sort dir_list in ascending order
 dir_list.sort()
